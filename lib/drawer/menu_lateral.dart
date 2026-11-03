@@ -8,6 +8,8 @@ import '../screens/pantalla6.dart';
 import '../screens/pantalla7.dart';
 import '../screens/pantalla8.dart';
 import '../screens/pantalla9.dart';
+import '../screens/pantalla10.dart';
+import '../screens/pantalla11.dart';
 
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -112,6 +114,26 @@ class MenuLateral extends StatelessWidget {
               Navigator.push(
                 context,
                 MaterialPageRoute(builder: (context) => const Pantalla9()),
+              );
+            },
+          ),
+                ListTile(
+            title: const Text('10. Contador'),
+            onTap: () {
+              Navigator.pop(context);
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const Pantalla10()),
+              );
+            },
+          ),
+                ListTile(
+            title: const Text('11. Instagram'),
+            onTap: () {
+              Navigator.pop(context);
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const Pantalla11()),
               );
             },
           ),
